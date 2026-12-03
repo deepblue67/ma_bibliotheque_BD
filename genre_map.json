@@ -1024,6 +1024,13 @@
   ],
   "source": "pass1_guess"
  },
+ "Assiégés": {
+  "genres": [
+   "Historique"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Asterix_le_gaulois_-_39_BD_CBR_CBZ_-_Les_Mordus": {
   "confidence": "high",
   "genres": [
@@ -1118,6 +1125,13 @@
    "Historique"
   ],
   "source": "oneshot_pass1"
+ },
+ "Au_coin_de_ma_rue": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "Au_cœur_des_terres_ensorcelées": {
   "confidence": "low",
@@ -1256,6 +1270,14 @@
   ],
   "source": "pass3"
  },
+ "Ayati": {
+  "genres": [
+   "Fantasy",
+   "Jeunesse"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
  "Azaqi": {
   "confidence": "high",
   "genres": [
@@ -1387,6 +1409,14 @@
   ],
   "source": "pass3"
  },
+ "Belleville_Story_-_Intégrale": {
+  "genres": [
+   "Policier / Thriller",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "Bellérophon_et_la_Chimère": {
   "confidence": "high",
   "genres": [
@@ -1447,6 +1477,13 @@
    "Fantastique / Horreur"
   ],
   "source": "pass3"
+ },
+ "Betty": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "Betty_Polo_-_La_grande_évasion": {
   "confidence": "low",
@@ -1867,6 +1904,21 @@
   ],
   "confidence": "medium",
   "source": "a_completer"
+ },
+ "Butch_Cassidy": {
+  "genres": [
+   "Western",
+   "Historique"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
+ "Bétail": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "Bêlit_Valeria_-_Acier_Contre_Magie": {
   "confidence": "high",
@@ -2458,6 +2510,14 @@
   ],
   "source": "pass3"
  },
+ "Codine": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Historique"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "Colette_-_Un_Ouragan_Sur_La_Bretagne": {
   "confidence": "high",
   "genres": [
@@ -2738,6 +2798,14 @@
   ],
   "source": "pass3"
  },
+ "Cult_Of_The_Lamb": {
+  "genres": [
+   "Fantastique / Horreur",
+   "Humour"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
+ },
  "Cutshin_Creek": {
   "confidence": "low",
   "genres": [
@@ -2783,6 +2851,14 @@
    "Jeunesse"
   ],
   "source": "pass1"
+ },
+ "Cœur_de_royaume": {
+  "genres": [
+   "Fantasy",
+   "Jeunesse"
+  ],
+  "confidence": "low",
+  "source": "pass3"
  },
  "Daemon": {
   "genres": [
@@ -3005,6 +3081,13 @@
    "Historique"
   ],
   "confidence": "medium",
+  "source": "pass3"
+ },
+ "Death_Road": {
+  "genres": [
+   "Policier / Thriller"
+  ],
+  "confidence": "low",
   "source": "pass3"
  },
  "Deathbringer": {
@@ -3230,6 +3313,14 @@
   ],
   "confidence": "medium",
   "source": "a_completer"
+ },
+ "Donjon_-_Clefs_en_main": {
+  "genres": [
+   "Fantasy",
+   "Humour"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "Donjon_-_Donjon_Antipodes": {
   "confidence": "high",
@@ -3483,6 +3574,14 @@
   ],
   "confidence": "low",
   "source": "a_completer"
+ },
+ "Economix_L_histoire_du_capitalisme_français": {
+  "genres": [
+   "Documentaire",
+   "Historique"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "Eddie_Brock_Carnage": {
   "genres": [
@@ -3839,6 +3938,13 @@
   ],
   "source": "pass1_guess"
  },
+ "Fables_bucoliques_autogérées": {
+  "genres": [
+   "Humour"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "Fabula_fantasia": {
   "genres": [
    "Fantasy",
@@ -3897,6 +4003,14 @@
   ],
   "source": "pass1_guess"
  },
+ "Fausse_Balle": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Humour"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "Faut_pas_prendre_les_cons_pour_des_gens": {
   "confidence": "high",
   "genres": [
@@ -3934,6 +4048,14 @@
    "Science-fiction"
   ],
   "source": "pass1"
+ },
+ "Finkel": {
+  "genres": [
+   "Aventure",
+   "Fantasy"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "Five": {
   "genres": [
@@ -4173,6 +4295,13 @@
    "Humour"
   ],
   "source": "pass1"
+ },
+ "Gaultier_de_Châlus": {
+  "genres": [
+   "Historique"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "Genève": {
   "confidence": "low",
@@ -4960,6 +5089,13 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Impressions_Claude_Monet": {
+  "genres": [
+   "Biographie"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
+ },
  "Impénétrable": {
   "confidence": "high",
   "genres": [
@@ -5197,6 +5333,13 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Je_suis_la_dernière_elfe": {
+  "genres": [
+   "Fantasy"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "Je_suis_leur_silence": {
   "confidence": "low",
   "genres": [
@@ -5204,6 +5347,14 @@
    "Historique"
   ],
   "source": "oneshot_pass1"
+ },
+ "Je_suis_pas_petite": {
+  "genres": [
+   "Humour",
+   "Jeunesse"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "Je_suis_un_ange_perdu": {
   "confidence": "low",
@@ -5573,6 +5724,14 @@
   "confidence": "high",
   "source": "a_completer"
  },
+ "Kochka": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Aventure"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
  "Kosmos": {
   "confidence": "low",
   "genres": [
@@ -5799,6 +5958,13 @@
    "Documentaire"
   ],
   "source": "oneshot_pass1"
+ },
+ "L_Insensé": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
  },
  "L_Odyssée": {
   "confidence": "high",
@@ -6371,6 +6537,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "L_événement": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Biographie"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
+ },
  "L_île_aux_géants": {
   "confidence": "low",
   "genres": [
@@ -6492,6 +6666,14 @@
    "Jeunesse"
   ],
   "source": "pass1_guess"
+ },
+ "La_Carte_du_Ciel": {
+  "genres": [
+   "Historique",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "La_Chambre_des_officiers": {
   "confidence": "high",
@@ -7076,6 +7258,13 @@
   ],
   "source": "oneshot_pass1"
  },
+ "La_désobéissance_du_radis": {
+  "genres": [
+   "Documentaire"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "La_faune_symbolique": {
   "confidence": "low",
   "genres": [
@@ -7348,6 +7537,13 @@
   ],
   "source": "oneshot_pass1"
  },
+ "La_pertinence_de_la_vie_idéale": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "La_petite_Voleuse_de_la_Tour_Eiffel": {
   "confidence": "low",
   "genres": [
@@ -7569,6 +7765,14 @@
    "Historique"
   ],
   "source": "oneshot_pass1"
+ },
+ "La_vie_extraordinaire_d_Arizona_Joe": {
+  "genres": [
+   "Western",
+   "Biographie"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "La_vieille_Anglaise_et_le_continent": {
   "confidence": "low",
@@ -8329,6 +8533,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Le_choc_des_tyrans": {
+  "genres": [
+   "Historique",
+   "Biographie"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
+ },
  "Le_choix_du_Roi": {
   "confidence": "high",
   "genres": [
@@ -8530,6 +8742,14 @@
   ],
   "source": "pass1_guess"
  },
+ "Le_frère_de_Göring": {
+  "genres": [
+   "Historique",
+   "Biographie"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Le_gigot_du_dimanche": {
   "confidence": "low",
   "genres": [
@@ -8665,6 +8885,14 @@
   ],
   "source": "pass1"
  },
+ "Le_loup_m_a_dit": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
  "Le_mURmure_de_la_mer": {
   "confidence": "low",
   "genres": [
@@ -8694,6 +8922,14 @@
    "Historique"
   ],
   "source": "pass1"
+ },
+ "Le_maître_de_Benson_Gate": {
+  "genres": [
+   "Policier / Thriller",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "pass3"
  },
  "Le_moine_fou": {
   "confidence": "high",
@@ -8844,6 +9080,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Le_pépère": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Humour"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "Le_rapport_W_Infiltré_à_Auschwitz": {
   "confidence": "high",
   "genres": [
@@ -8939,6 +9183,14 @@
    "Fantasy"
   ],
   "source": "pass2_web"
+ },
+ "Le_silence_et_la_colère": {
+  "genres": [
+   "Historique",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "Le_sursis": {
   "genres": [
@@ -9239,6 +9491,14 @@
   "confidence": "high",
   "source": "a_completer"
  },
+ "Les_Chaventuriers": {
+  "genres": [
+   "Jeunesse",
+   "Aventure"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
+ },
  "Les_Chevaliers_d_Émeraude": {
   "confidence": "high",
   "genres": [
@@ -9383,6 +9643,22 @@
   ],
   "confidence": "medium",
   "source": "a_completer"
+ },
+ "Les_Enfants_de_Microscopia": {
+  "genres": [
+   "Jeunesse",
+   "Science-fiction"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
+ "Les_Enfants_du_Désastre": {
+  "genres": [
+   "Historique",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "high",
+  "source": "pass3"
  },
  "Les_Enfants_perchés_de_la_Révolution": {
   "genres": [
@@ -9811,6 +10087,13 @@
   ],
   "source": "pass1_guess"
  },
+ "Les_Techno-prophètes": {
+  "genres": [
+   "Documentaire"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
+ },
  "Les_Timour": {
   "genres": [
    "Historique",
@@ -9891,6 +10174,14 @@
    "Humour"
   ],
   "source": "pass1"
+ },
+ "Les_arcanes_de_Naheulbeuk": {
+  "genres": [
+   "Fantasy",
+   "Humour"
+  ],
+  "confidence": "high",
+  "source": "pass3"
  },
  "Les_arcanes_de_la_lune_noire": {
   "confidence": "high",
@@ -9975,6 +10266,14 @@
   "confidence": "low",
   "genres": [],
   "source": "unresolved"
+ },
+ "Les_brigades_du_temps": {
+  "genres": [
+   "Science-fiction",
+   "Humour"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "Les_cahiers_de_Douai": {
   "confidence": "low",
@@ -10221,6 +10520,13 @@
   ],
   "confidence": "high",
   "source": "a_completer"
+ },
+ "Les_fables_du_Roi_des_Aulnes": {
+  "genres": [
+   "Fantasy"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "Les_fidèles": {
   "confidence": "low",
@@ -10729,6 +11035,13 @@
   ],
   "confidence": "medium",
   "source": "pass3"
+ },
+ "Les_super-vilains_se_déchaînent_-_La_forge_de_l_âme": {
+  "genres": [
+   "Super-héros"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "Les_sœurs_Grémillet": {
   "confidence": "low",
@@ -11617,6 +11930,13 @@
   "confidence": "high",
   "source": "a_completer"
  },
+ "Matisse_-_Le_rêve_absolu": {
+  "genres": [
+   "Biographie"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
+ },
  "Mattéo": {
   "confidence": "high",
   "genres": [
@@ -11670,6 +11990,13 @@
   ],
   "confidence": "medium",
   "source": "a_completer"
+ },
+ "Max_Deblé_-_La_Vente_C_est_Pas_Gagné": {
+  "genres": [
+   "Humour"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "Mecs_in_progress": {
   "confidence": "low",
@@ -11823,6 +12150,14 @@
    "Jeunesse",
    "Drame / Chronique sociale"
   ],
+  "source": "pass3"
+ },
+ "Michel": {
+  "genres": [
+   "Humour",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
   "source": "pass3"
  },
  "Michel_Vaillant": {
@@ -12050,6 +12385,14 @@
    "Humour"
   ],
   "source": "oneshot_pass1"
+ },
+ "Mondo_Reverso": {
+  "genres": [
+   "Western",
+   "Humour"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "Monsieur_Vadim": {
   "confidence": "high",
@@ -12422,6 +12765,14 @@
    "Aventure"
   ],
   "source": "pass1"
+ },
+ "Necromancy": {
+  "genres": [
+   "Fantastique / Horreur",
+   "Historique"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "Neige_de_Sang": {
   "confidence": "low",
@@ -13545,6 +13896,13 @@
   "confidence": "medium",
   "source": "a_completer"
  },
+ "Quitter_la_Glace": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "Quotidien_Survival": {
   "confidence": "low",
   "genres": [
@@ -14429,6 +14787,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Shadow_Banking": {
+  "genres": [
+   "Policier / Thriller",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Sherlock_Holmes": {
   "confidence": "high",
   "genres": [
@@ -14511,6 +14877,13 @@
   ],
   "confidence": "medium",
   "source": "a_completer"
+ },
+ "Silent_Rose_-_Six_notes_sous_terre": {
+  "genres": [
+   "Fantastique / Horreur"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "Silex_and_the_city": {
   "confidence": "high",
@@ -14775,6 +15148,13 @@
   ],
   "confidence": "low",
   "source": "a_completer"
+ },
+ "Spire": {
+  "genres": [
+   "Science-fiction"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
  },
  "Spirite": {
   "confidence": "low",
@@ -15480,6 +15860,14 @@
   ],
   "source": "pass1_guess"
  },
+ "Titeuf": {
+  "genres": [
+   "Humour",
+   "Jeunesse"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Tokyo_Blues": {
   "confidence": "low",
   "genres": [
@@ -16164,6 +16552,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Une_voix_pour_la_liberté": {
+  "genres": [
+   "Biographie",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "Universal_War_One": {
   "confidence": "high",
   "genres": [
@@ -16550,6 +16946,14 @@
    "Fantastique / Horreur"
   ],
   "source": "pass1"
+ },
+ "WAKFU_Remington": {
+  "genres": [
+   "Fantasy",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "W_E_S_T": {
   "confidence": "high",
