@@ -17501,5 +17501,109 @@
    "Fantasy"
   ],
   "source": "pass3"
+ },
+ "Les_mondes_d_Aldébaran_-_1_Aldébaran": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_2_Bételgeuse": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_3_Antarès": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_5_Retour_sur_Aldébaran": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_6_Neptune": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_7_Bellatrix": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Kenya": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Namibia": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Amazonie": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Scotland": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Mermaid_Project": {
+  "genres": [
+   "Science-fiction",
+   "Policier / Thriller"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Mermaid_Project_Mutations": {
+  "genres": [
+   "Science-fiction",
+   "Policier / Thriller"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "La_porte_de_Brazenac": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "medium",
+  "source": "sous_series"
  }
 }
