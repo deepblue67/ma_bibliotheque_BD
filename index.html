@@ -29,8 +29,8 @@
      livraison, dans tous les liens (et les trois de uploader.html), pour forcer les navigateurs (iPhone compris) à recharger.
      themes.js est volontairement bloquant et placé AVANT style.css : il pose le thème
      mémorisé (et charge ses polices) avant le premier affichage. -->
-<script src="themes.js?v=3.10"></script>
-<link rel="stylesheet" href="style.css?v=3.10">
+<script src="themes.js?v=3.11"></script>
+<link rel="stylesheet" href="style.css?v=3.11">
 </head>
 <body>
 
@@ -372,6 +372,7 @@
               <ul>
               <li><b>Synchronisation</b> : une modification faite sur le PC apparaît sur l'iPhone sans recharger la page, et inversement.</li>
               <li><b>Lettres étrangères</b> : la recherche ignore les accents et les lettres particulières. « soren » trouve Søren, « strasse » Straße, « lukasz » Łukasz, « thor » Þór ; ø, ß, ł, đ, ð, þ et ı se tapent comme o, ss, l, d, d, th et i.</li>
+              <li><b>Séries liées</b> : une fiche rangée sous une autre série affiche « série liée à … » sous son titre, et la recherche de cette série la trouve aussi. « les mondes de leo » donne ainsi les cycles des Mondes d'Aldébaran, Kenya, Mermaid Project et les autres albums du dossier.</li>
               <li><b>Chercher un sigle</b> : tape-le avec ses points ou son $ (« I.R.$ », « M.A.D », « W.I.T.C.H ») pour ne trouver que la série. Sans les points (« irs »), la recherche porte aussi sur l'intérieur des mots (« soirs »).</li>
               <li><b>Thème, style et présentation</b> : ils sont choisis appareil par appareil, dans Réglages → Thème, Style et Présentation. <b>Style</b> affine l'aspect du thème, aspect par aspect : pour le bandeau (police, écriture et ombre du titre, fond, champs de recherche, puces de filtre, bouton Réglages) et pour les pages (police des titres, vignettes et fiche, pastilles, boutons, panneaux). Cinq préréglages en tête (D'origine, Doux, Élégant, Épuré, Tout BD) et un aperçu qui change tout de suite ; « personnalisé » s'affiche dès qu'un réglage s'en écarte. <b>D'origine</b> remet tout comme le thème.</li>
               <li><b>Fiche précédente / suivante</b> : dans une fiche ouverte, les flèches ‹ › en haut à gauche (ou les touches ← → du clavier, ou un glissement du doigt vers la gauche ou la droite sur l'iPhone) passent à la fiche voisine, dans l'ordre de la grille, recherche, filtres et tri compris. Le numéro entre les flèches dit où tu en es. En refermant, la grille se place sur la dernière fiche vue. Pendant une modification (✎ ouvert), le clavier et le doigt ne changent pas de fiche.</li>
@@ -528,16 +529,16 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"
         integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o"
         crossorigin="anonymous"></script>
-<script src="config.js?v=3.10"></script>
+<script src="config.js?v=3.11"></script>
 <!-- 3.8 : le code de l'appli est découpé en 7 fichiers qui se partagent les mêmes noms ; ils
      doivent être chargés tous, et dans cet ordre (le dernier lance l'appli). README :
      « Organisation du code ». -->
-<script src="app.js?v=3.10"></script>
-<script src="grille.js?v=3.10"></script>
-<script src="fiche.js?v=3.10"></script>
-<script src="reglages.js?v=3.10"></script>
-<script src="doublons.js?v=3.10"></script>
-<script src="carnet.js?v=3.10"></script>
-<script src="demarrage.js?v=3.10"></script>
+<script src="app.js?v=3.11"></script>
+<script src="grille.js?v=3.11"></script>
+<script src="fiche.js?v=3.11"></script>
+<script src="reglages.js?v=3.11"></script>
+<script src="doublons.js?v=3.11"></script>
+<script src="carnet.js?v=3.11"></script>
+<script src="demarrage.js?v=3.11"></script>
 </body>
 </html>

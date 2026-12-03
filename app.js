@@ -13,8 +13,8 @@
   // ordinaire, +1.0 pour une refonte), avec le même numéro dans tous les ?v= de
   // index.html (un par fichier : themes, style, config et les 7 fichiers du code, depuis
   // la 3.8) et de uploader.html, et une ligne dans l'historique « Versions » du README.
-  var APP_VERSION = "3.10";
-  var APP_VERSION_DATE = "2026-11-14";
+  var APP_VERSION = "3.11";
+  var APP_VERSION_DATE = "2026-12-03";
 
   // ---------- mode propriétaire (3.3) ----------
   // Propriétaire = appareil connecté à Supabase (Supabase Auth, e-mail + mot de passe ; voir
@@ -943,12 +943,14 @@
   // n'apparaît nulle part à l'écran. Seule exception, les fiches fusionnées dans celle-ci :
   // elles n'ont plus de vignette, on les retrouve donc par le nom affiché dans la ligne
   // « Fiche fusionnée ici » (leur titre corrigé s'il y en a un).
+  // 3.11 : la série liée, affichée dans la fiche (« série liée à Les mondes de Leo »), répond aussi :
+  // « les mondes de leo » trouve les cycles des Mondes d'Aldébaran, Kenya, Mermaid Project...
   function buildSearchIndex(entries) {
     entries.forEach(function (e) {
       var labels = (e._vis || []).map(function (i) { return e._disp[i]; }).join(" ");
       var merged = (e._merged || []).map(function (m) { return (state.overrides[m.id] || {}).title || m.title; }).join(" ");
       e._qTitle = " " + both(e.title) + " ";
-      e._qAll = " " + both(e.title + " " + merged + " " + labels) + " ";
+      e._qAll = " " + both(e.title + " " + merged + " " + labels + " " + (e.parent_series || "")) + " ";
       e._qAuthor = " " + both(e.author || "") + " ";
     });
   }
