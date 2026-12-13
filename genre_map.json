@@ -1743,6 +1743,14 @@
   ],
   "source": "pass1"
  },
+ "Bougainvillier": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Humour"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "Boule_à_zéro": {
   "confidence": "high",
   "genres": [
@@ -2860,6 +2868,14 @@
   "confidence": "low",
   "source": "pass3"
  },
+ "D": {
+  "genres": [
+   "Fantastique / Horreur",
+   "Historique"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Daemon": {
   "genres": [
    "Historique",
@@ -2867,6 +2883,14 @@
   ],
   "confidence": "medium",
   "source": "a_completer"
+ },
+ "Daffodil": {
+  "genres": [
+   "Fantastique / Horreur",
+   "Policier / Thriller"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
  },
  "Dakota": {
   "genres": [
@@ -3863,6 +3887,14 @@
   ],
   "source": "pass1_guess"
  },
+ "Estelle": {
+  "genres": [
+   "Historique",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
  "Et_paf_Un_an_de_plus_en_pleine_figure": {
   "confidence": "high",
   "genres": [
@@ -3930,6 +3962,14 @@
    "Drame / Chronique sociale"
   ],
   "source": "pass1_guess"
+ },
+ "Extrême_l_histoire_du_Groupe_Militaire_de_Haute_Montagne": {
+  "genres": [
+   "Documentaire",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "FRNCK": {
   "confidence": "low",
@@ -4079,6 +4119,14 @@
    "Historique"
   ],
   "source": "pass2_web"
+ },
+ "Flocons": {
+  "genres": [
+   "Jeunesse",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "Flous_artistiques": {
   "confidence": "low",
@@ -5133,6 +5181,13 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Inferni": {
+  "genres": [
+   "Fantastique / Horreur"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
  "Inguinis": {
   "confidence": "low",
   "genres": [],
@@ -5250,6 +5305,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Jamais": {
+  "genres": [
+   "Humour",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "James_Bond_Classics_-_Casino_Royale": {
   "confidence": "high",
   "genres": [
@@ -5294,6 +5357,13 @@
    "Drame / Chronique sociale"
   ],
   "source": "oneshot_pass1"
+ },
+ "Je_reviens_dans_six_mois": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "Je_suis_Cathare": {
   "confidence": "med",
@@ -5378,6 +5448,14 @@
    "Policier / Thriller"
   ],
   "source": "oneshot_pass1"
+ },
+ "Jefferson_2": {
+  "genres": [
+   "Jeunesse",
+   "Policier / Thriller"
+  ],
+  "confidence": "high",
+  "source": "a_completer"
  },
  "Jekyll_Hyde_-_Le_docteur_et_l_assassin": {
   "confidence": "low",
@@ -5562,6 +5640,13 @@
    "Fantasy"
   ],
   "source": "pass1"
+ },
+ "Kaleïdos": {
+  "genres": [
+   "Fantasy"
+  ],
+  "confidence": "low",
+  "source": "a_completer"
  },
  "Kali": {
   "confidence": "low",
@@ -5952,6 +6037,14 @@
   ],
   "source": "pass1"
  },
+ "L_Incroyable_Histoire": {
+  "genres": [
+   "Documentaire",
+   "Historique"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "L_Incroyable_histoire_de_l_automobile": {
   "confidence": "high",
   "genres": [
@@ -6115,6 +6208,14 @@
    "Historique"
   ],
   "source": "pass3"
+ },
+ "L_anomalie": {
+  "genres": [
+   "Science-fiction",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
  },
  "L_apogée_des_dragons": {
   "confidence": "med",
@@ -6889,6 +6990,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "La_Légende_de_Salomé": {
+  "genres": [
+   "Historique",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "La_Légende_des_Stryges": {
   "genres": [
    "Fantastique / Horreur",
@@ -6949,6 +7058,14 @@
    "Aventure"
   ],
   "source": "oneshot_pass1"
+ },
+ "La_Mort_de_Staline": {
+  "genres": [
+   "Historique",
+   "Humour"
+  ],
+  "confidence": "high",
+  "source": "pass3"
  },
  "La_Muette_-_Drancy_un_camp_aux_portes_de_Paris": {
   "confidence": "high",
@@ -7151,6 +7268,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "La_bibliothèque_des_vampires": {
+  "genres": [
+   "Fantastique / Horreur",
+   "Jeunesse"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
  "La_brigade_des_cauchemars": {
   "confidence": "high",
   "genres": [
@@ -7279,6 +7404,13 @@
    "Historique"
   ],
   "source": "oneshot_pass1"
+ },
+ "La_fin_de_la_fiction": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
  },
  "La_fin_du_sens": {
   "confidence": "low",
@@ -7588,6 +7720,14 @@
    "Science-fiction"
   ],
   "source": "pass1"
+ },
+ "La_porte_de_Brazenac": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "medium",
+  "source": "sous_series"
  },
  "La_prière_aux_étoiles": {
   "confidence": "low",
@@ -8697,6 +8837,13 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Le_débutant_-_Quand_Steven_n_était_pas_Spielberg": {
+  "genres": [
+   "Biographie"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
+ },
  "Le_déclic": {
   "confidence": "high",
   "genres": [
@@ -9691,6 +9838,14 @@
   ],
   "source": "pass3"
  },
+ "Les_Entremondes": {
+  "genres": [
+   "Humour",
+   "Science-fiction"
+  ],
+  "confidence": "medium",
+  "source": "pass3"
+ },
  "Les_Envahichieurs": {
   "confidence": "low",
   "genres": [
@@ -10664,6 +10819,13 @@
   ],
   "source": "pass1_guess"
  },
+ "Les_informaticiens": {
+  "genres": [
+   "Humour"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Les_jardins_invisibles": {
   "confidence": "low",
   "genres": [
@@ -10733,6 +10895,54 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Les_mondes_d_Aldébaran_-_1_Aldébaran": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_2_Bételgeuse": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_3_Antarès": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_5_Retour_sur_Aldébaran": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_6_Neptune": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_d_Aldébaran_-_7_Bellatrix": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
  "Les_mondes_de_Leo_-_1-Centaurus": {
   "confidence": "high",
   "genres": [
@@ -10753,6 +10963,54 @@
    "Science-fiction"
   ],
   "source": "pass1"
+ },
+ "Les_mondes_de_Leo_-_Amazonie": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Kenya": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Mermaid_Project": {
+  "genres": [
+   "Science-fiction",
+   "Policier / Thriller"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Mermaid_Project_Mutations": {
+  "genres": [
+   "Science-fiction",
+   "Policier / Thriller"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Namibia": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
+ },
+ "Les_mondes_de_Leo_-_Scotland": {
+  "genres": [
+   "Science-fiction",
+   "Fantastique / Horreur"
+  ],
+  "confidence": "high",
+  "source": "sous_series"
  },
  "Les_mondes_de_Leo_-_Terres_lointaines_HD": {
   "confidence": "high",
@@ -12203,6 +12461,13 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Mille_ans": {
+  "genres": [
+   "Science-fiction"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "Mille_femmes_blanches": {
   "confidence": "low",
   "genres": [
@@ -12452,6 +12717,13 @@
   ],
   "source": "pass1"
  },
+ "Montefiore": {
+  "genres": [
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "low",
+  "source": "oneshot_delta"
+ },
  "Moon_Knight_le_poing_de_Khonsou": {
   "genres": [
    "Super-héros"
@@ -12594,6 +12866,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Mycroft_Inquisitor": {
+  "genres": [
+   "Science-fiction",
+   "Policier / Thriller"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Myrtis": {
   "confidence": "high",
   "genres": [
@@ -12699,6 +12979,14 @@
   "confidence": "medium",
   "source": "a_completer"
  },
+ "Nanterre_avant_l_orage": {
+  "genres": [
+   "Drame / Chronique sociale",
+   "Historique"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "Naragam": {
   "confidence": "low",
   "genres": [
@@ -12772,6 +13060,13 @@
    "Historique"
   ],
   "confidence": "medium",
+  "source": "pass3"
+ },
+ "Negalyod": {
+  "genres": [
+   "Science-fiction"
+  ],
+  "confidence": "high",
   "source": "pass3"
  },
  "Neige_de_Sang": {
@@ -13044,6 +13339,13 @@
   "confidence": "high",
   "source": "a_completer"
  },
+ "Obscurcia": {
+  "genres": [
+   "Fantastique / Horreur"
+  ],
+  "confidence": "low",
+  "source": "pass3"
+ },
  "Odyxes": {
   "confidence": "low",
   "genres": [
@@ -13081,6 +13383,14 @@
    "Policier / Thriller"
   ],
   "source": "pass1_guess"
+ },
+ "Oliver_Peter": {
+  "genres": [
+   "Fantastique / Horreur",
+   "Historique"
+  ],
+  "confidence": "low",
+  "source": "pass3"
  },
  "On_Mars": {
   "confidence": "low",
@@ -13171,6 +13481,14 @@
   ],
   "source": "pass1"
  },
+ "Opération_Yantar_-_Juin_2029_la_Russie_attaque_les_pays_Baltes": {
+  "genres": [
+   "Guerre",
+   "Policier / Thriller"
+  ],
+  "confidence": "high",
+  "source": "oneshot_delta"
+ },
  "Oracle": {
   "confidence": "low",
   "genres": [
@@ -13255,6 +13573,14 @@
   "confidence": "high",
   "source": "pass3"
  },
+ "Paci_-_Intégrale": {
+  "genres": [
+   "Policier / Thriller",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "Pandamonia": {
   "confidence": "low",
   "genres": [
@@ -13300,6 +13626,13 @@
    "Science-fiction"
   ],
   "source": "pass1_guess"
+ },
+ "Parallèle": {
+  "genres": [
+   "Science-fiction"
+  ],
+  "confidence": "low",
+  "source": "pass3"
  },
  "Paranormalement": {
   "confidence": "low",
@@ -13413,6 +13746,14 @@
   "genres": [
    "Fantasy"
   ],
+  "source": "pass3"
+ },
+ "Pedro_le_Coati": {
+  "genres": [
+   "Humour",
+   "Jeunesse"
+  ],
+  "confidence": "medium",
   "source": "pass3"
  },
  "Peggy_Sue_et_les_fantômes": {
@@ -13844,6 +14185,14 @@
   ],
   "source": "oneshot_pass1"
  },
+ "Quand_j_étais_petite_je_rêvais_d_être_muse": {
+  "genres": [
+   "Biographie",
+   "Drame / Chronique sociale"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
+ },
  "Quasichroniques": {
   "genres": [
    "Humour",
@@ -14164,6 +14513,14 @@
    "Fantastique / Horreur"
   ],
   "source": "oneshot_pass1"
+ },
+ "Richard_Cœur_de_Lion_-_Intégrale": {
+  "genres": [
+   "Historique",
+   "Aventure"
+  ],
+  "confidence": "medium",
+  "source": "oneshot_delta"
  },
  "Richelieu": {
   "confidence": "high",
@@ -14878,6 +15235,14 @@
   "confidence": "medium",
   "source": "a_completer"
  },
+ "Silas_Corey": {
+  "genres": [
+   "Policier / Thriller",
+   "Historique"
+  ],
+  "confidence": "high",
+  "source": "pass3"
+ },
  "Silent_Rose_-_Six_notes_sous_terre": {
   "genres": [
    "Fantastique / Horreur"
@@ -15237,6 +15602,14 @@
   ],
   "confidence": "high",
   "source": "a_completer"
+ },
+ "Star_Wars_Icones": {
+  "genres": [
+   "Science-fiction",
+   "Aventure"
+  ],
+  "confidence": "high",
+  "source": "pass3"
  },
  "Star_Wars_Jedi_Knights": {
   "genres": [
@@ -17502,108 +17875,12 @@
   ],
   "source": "pass3"
  },
- "Les_mondes_d_Aldébaran_-_1_Aldébaran": {
+ "Le_bestiaire_des_mondes_d_Aldébaran": {
   "genres": [
    "Science-fiction",
-   "Aventure"
+   "Documentaire"
   ],
   "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_d_Aldébaran_-_2_Bételgeuse": {
-  "genres": [
-   "Science-fiction",
-   "Aventure"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_d_Aldébaran_-_3_Antarès": {
-  "genres": [
-   "Science-fiction",
-   "Aventure"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_d_Aldébaran_-_5_Retour_sur_Aldébaran": {
-  "genres": [
-   "Science-fiction",
-   "Aventure"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_d_Aldébaran_-_6_Neptune": {
-  "genres": [
-   "Science-fiction",
-   "Aventure"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_d_Aldébaran_-_7_Bellatrix": {
-  "genres": [
-   "Science-fiction",
-   "Aventure"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_de_Leo_-_Kenya": {
-  "genres": [
-   "Science-fiction",
-   "Fantastique / Horreur"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_de_Leo_-_Namibia": {
-  "genres": [
-   "Science-fiction",
-   "Fantastique / Horreur"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_de_Leo_-_Amazonie": {
-  "genres": [
-   "Science-fiction",
-   "Fantastique / Horreur"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_de_Leo_-_Scotland": {
-  "genres": [
-   "Science-fiction",
-   "Fantastique / Horreur"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_de_Leo_-_Mermaid_Project": {
-  "genres": [
-   "Science-fiction",
-   "Policier / Thriller"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "Les_mondes_de_Leo_-_Mermaid_Project_Mutations": {
-  "genres": [
-   "Science-fiction",
-   "Policier / Thriller"
-  ],
-  "confidence": "high",
-  "source": "sous_series"
- },
- "La_porte_de_Brazenac": {
-  "genres": [
-   "Science-fiction",
-   "Fantastique / Horreur"
-  ],
-  "confidence": "medium",
   "source": "sous_series"
  }
 }
